@@ -1,4 +1,4 @@
-# Digital Business Card
+# Digital Business Card Platform
 
 A self-hosted digital business card built with PHP, HTML, CSS, and vanilla JavaScript. It includes a browser-based PHP administration panel, JSON-powered content storage, a bilingual Persian/English interface, and Progressive Web App (PWA) support.
 
